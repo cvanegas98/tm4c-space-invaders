@@ -1,0 +1,46 @@
+# ===== Keil uVision / MDK =====
+Listings/
+Objects/
+*.uvgui.*
+*.uvguix.*
+*.uvoptx
+*.uvmpw
+*.uvproj
+*.uvprojx.backup*
+*.dep
+*.crf
+*.d
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.bak
+*.htm
+*.lnp
+*.iex
+JLinkLog.txt
+
+# ===== CMSIS / RTE / device packs (regenerated locally) =====
+RTE/
+*.scvd
+keil/Keil/
+
+# ===== GCC / arm-none-eabi builds =====
+build/
+out/
+*.a
+*.srec
+
+# ===== VS Code =====
+.vscode/
+*.code-workspace
+
+# ===== OS / editor =====
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
